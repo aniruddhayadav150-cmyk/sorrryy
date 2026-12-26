@@ -23,7 +23,6 @@
     body:after{right:-42px;bottom:2%;transform:rotate(18deg);color:#cbb9df}
     button{font:inherit}
     .site{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:30px 16px}
-    .watermark{position:fixed;right:clamp(12px,4vw,42px);top:18px;font-size:11px;letter-spacing:.16em;color:#8e7787;opacity:.7;font-weight:700;z-index:5}
     .sparkle{position:fixed;pointer-events:none;z-index:0;color:#d99fb5;opacity:.45;font-size:24px;animation:float 7s ease-in-out infinite}
     .s1{top:18%;right:12%}.s2{bottom:17%;left:10%;animation-delay:-3s}.s3{top:72%;right:8%;animation-delay:-5s}
     @keyframes float{50%{transform:translateY(-14px) rotate(14deg)}}
@@ -82,7 +81,7 @@
     .progress i{width:6px;height:6px;border-radius:50%;background:#e7cbd7}
     .progress i.active{background:#b58ca8;width:19px;border-radius:8px}
     .small-heart{font-size:18px;margin:0 4px}
-    @media(max-width:420px){.site{padding:18px 12px}.panel{border-radius:23px;padding:25px 19px}.watermark{top:10px;right:12px;font-size:9px}.scratch-wrap{height:125px}.choice-row>*{flex:1 1 125px}}
+    @media(max-width:420px){.site{padding:18px 12px}.panel{border-radius:23px;padding:25px 19px}.scratch-wrap{height:125px}.choice-row>*{flex:1 1 125px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -143,7 +142,6 @@
         <p class="sign">With all my love, ♥</p>
       </div>
       <button class="primary" id="replay">Replay our little moment ↻</button>
-      <div class="footer">MADE WITH LOVE · @CODE_AND_CREATIVITY</div>
     </section>
   </main>
 <script>
